@@ -23,6 +23,7 @@
 		4FA1B0092F00000100A1B2C3 /* ShortcutClipboard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FA1B0082F00000100A1B2C3 /* ShortcutClipboard.swift */; };
 		4FA1B00B2F00000100A1B2C3 /* ShortcutClipboardTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FA1B00A2F00000100A1B2C3 /* ShortcutClipboardTests.swift */; };
 		4FA1B00D2F00000100A1B2C3 /* AppCopyright.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FA1B00C2F00000100A1B2C3 /* AppCopyright.swift */; };
+		4FA1B00F2F00000100A1B2C3 /* AppCopyrightTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FA1B00E2F00000100A1B2C3 /* AppCopyrightTests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -63,6 +64,7 @@
 		4FA1B0082F00000100A1B2C3 /* ShortcutClipboard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShortcutClipboard.swift; sourceTree = "<group>"; };
 		4FA1B00A2F00000100A1B2C3 /* ShortcutClipboardTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShortcutClipboardTests.swift; sourceTree = "<group>"; };
 		4FA1B00C2F00000100A1B2C3 /* AppCopyright.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCopyright.swift; sourceTree = "<group>"; };
+		4FA1B00E2F00000100A1B2C3 /* AppCopyrightTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCopyrightTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -143,6 +145,7 @@
 				4FA1B0022F00000100A1B2C3 /* ShortcutTests.swift */,
 				4FA1B0062F00000100A1B2C3 /* ToolVisibilityTests.swift */,
 				4FA1B00A2F00000100A1B2C3 /* ShortcutClipboardTests.swift */,
+				4FA1B00E2F00000100A1B2C3 /* AppCopyrightTests.swift */,
 			);
 			path = QuickKeyAssistantAppTests;
 			sourceTree = "<group>";
@@ -305,6 +308,7 @@
 				4FA1B0032F00000100A1B2C3 /* ShortcutTests.swift in Sources */,
 				4FA1B0072F00000100A1B2C3 /* ToolVisibilityTests.swift in Sources */,
 				4FA1B00B2F00000100A1B2C3 /* ShortcutClipboardTests.swift in Sources */,
+				4FA1B00F2F00000100A1B2C3 /* AppCopyrightTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
